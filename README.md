@@ -21,8 +21,27 @@ https://github.com/user-attachments/assets/91fc4947-938a-4ca4-9fed-257aac4f7e9e
 
 ## Example · Handling a missing delivery
 
-A customer asks for a refund on an order that never arrived. The customer service agent asks the order agent to verify ownership and the logistics agent to check delivery status. The refund agent checks eligibility and requests human approval above a set amount.
+> “My order hasn’t arrived. I already gave you my order number. Can I get a refund?”
 
-**What happens if a tool times out?** The agent can retry a delivery lookup. Before retrying a refund, it must check whether the payment already went through. That distinction prevents a network failure from turning into a duplicate payment.
+### Harness Engineering in practice
+
+The customer service agent retrieves the order number from the session. It asks the order agent to look up the purchase and the logistics agent to check the shipment. If the delivery qualifies for a refund, the refund agent checks the amount against the approval policy. The customer service agent stays in charge of the conversation.
+
+**What if a tool times out?** The logistics agent can retry a tracking lookup. A refund is different. The payment system may have issued it even if the confirmation never arrived. The refund agent checks the transaction status before trying again. If the status is still unclear, it flags the case for review.
+
+### Building the system in six steps
+
+| Step | How it applies to this request |
+| --- | --- |
+| 1. Clarify goals | Resolve missing-delivery requests quickly and accurately. Measure resolution time, refund decision accuracy, and duplicate refunds. |
+| 2. Build agents | Give each specialist a clear task. For example, the order agent uses the saved order number and asks for clarification only if it cannot identify the order. |
+| 3. Orchestrate agents | Use the **agents-as-tools** pattern. The customer service agent calls the specialists and uses their findings to give the customer one answer. |
+| 4. Define tools | Connect the agents to the order and logistics systems. Give the refund agent separate tools to issue a refund and check its status. |
+| 5. Set boundaries | Require the refund tool to verify order ownership. Require human approval before issuing a refund above the policy threshold. |
+| 6. Inspect and improve | Simulate a successful refund with a lost confirmation. Review the trace to verify that the agent checks the status and issues no second refund. Fix any failure and rerun the test. |
+
+**What the customer hears if approval is pending**
+
+> “I found your order and checked the tracking history. Your refund needs approval because of the amount. I’ve sent it for review. You don’t need to submit another request.”
 
 [Jerome Zhao](https://github.com/jeromezhao-zhaojunxue) · [Explore FormToPart Studio](https://github.com/jeromezhao-zhaojunxue/formtopart-studio)
