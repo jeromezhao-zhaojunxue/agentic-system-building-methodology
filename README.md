@@ -2,7 +2,7 @@
 
 How do you turn a business requirement into a reliable agentic system?
 
-This 11-minute video introduces two foundational concepts for building agentic systems—the **Agent Loop** and **Harness Engineering**. It then walks you through **six implementation steps** using customer service examples, from looking up an order to deciding when a refund needs human approval.
+**Agentic System Building Methodology** introduces two foundational concepts—the **Agent Loop** and **Harness Engineering**—along with **six implementation steps** to help enterprises build AI agents that operate reliably, effectively, and safely while delivering tangible business value.
 
 `Agent Loop` `Harness Engineering` `Multi-Agent Orchestration` `Guardrails` `Evaluation`
 
