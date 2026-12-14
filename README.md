@@ -2,7 +2,7 @@
 
 How do you turn a business requirement into a reliable agentic system?
 
-In this 11-minute course, I introduce two foundational concepts, the Agent Loop and Harness Engineering, and walk through six implementation steps using practical customer service examples.
+This 11-minute video introduces two foundational concepts for building agentic systems—the **Agent Loop** and **Harness Engineering**. It then walks you through **six implementation steps** using customer service examples, from looking up an order to deciding when a refund needs human approval.
 
 `Agent Loop` `Harness Engineering` `Multi-Agent Orchestration` `Guardrails` `Evaluation`
 
