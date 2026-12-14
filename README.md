@@ -8,7 +8,7 @@ How do you turn a business requirement into a reliable agentic system?
 
 https://github.com/user-attachments/assets/91fc4947-938a-4ca4-9fed-257aac4f7e9e
 
-**[▶ Watch in HD](https://jeromezhao-zhaojunxue.github.io/agentic-system-building-methodology/)** · [Download slides](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/Agentic-System-Building-Methodology.pptx) · [Captions (SRT)](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/English.srt) · [Captions (VTT)](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/English.vtt) · [Word transcript](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/Agentic-System-Building-Methodology.docx)
+**[▶ Watch in HD](https://jeromezhao-zhaojunxue.github.io/agentic-system-building-methodology/)** · [Download slides](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/Agentic-System-Building-Methodology.pptx) · [Word transcript](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/Agentic-System-Building-Methodology.docx) · [Captions (SRT)](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/English.srt) · [Captions (VTT)](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/English.vtt)
 
 ## Course outline
 
