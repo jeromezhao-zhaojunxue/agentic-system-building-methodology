@@ -14,10 +14,10 @@ https://github.com/user-attachments/assets/91fc4947-938a-4ca4-9fed-257aac4f7e9e
 
 | Start | Topic | What you’ll learn |
 | --- | --- | --- |
-| 00:00 | Business goals | Define the outcome you want the agent to deliver. |
-| 00:48 | Agent loop | Use the result of an order lookup to decide when to stop or ask for clarification. |
-| 03:00 | Harness engineering | Coordinate tools, permissions, context, tracing and recovery. |
-| 05:25 | Six implementation steps | Clarify goals, build agents, orchestrate them, define tools, set boundaries, and evaluate and improve the system. |
+| 00:00 | Introduction | Get an overview of the methodology and how its two core concepts guide the six implementation steps. |
+| 00:48 | Agent Loop | Learn how an agent acts toward a goal, observes the result, and decides whether to stop or continue. |
+| 03:00 | Harness Engineering | Learn how to design the tools, permissions, and feedback mechanisms that help agents work together safely. |
+| 05:25 | Six Implementation Steps | Follow six steps to build a reliable, effective, and safe agentic system, from defining business goals to evaluating and improving the system. |
 
 ## Example · Handling a missing delivery
 
